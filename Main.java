@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
         
-        String highSchoolName = "Birch Wathen Lenox"
+        String highSchoolName = "Birch Wathen Lenox";
 
         double drinkPrice = 1.50;
         double candyPrice = 1.25;
